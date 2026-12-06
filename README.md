@@ -1,15 +1,15 @@
  # vrinda-stores-sales-analysis
 Sales data analysis and interactive dashboard created using Microsoft Excel.🛍️ Vrinda Stores Sales Analysis
 
-📌 Project Overview
+Project Overview
 
 This project focuses on analysing Vrinda Stores sales data using Microsoft Excel to understand sales performance, customer purchasing patterns and business trends.
 
-🎯 Project Objective
+Project Objective
 
 To analyse sales data and identify meaningful business insights through data analysis and visualisation.
 
-🛠️ Tools Used
+ Tools Used
 
 - Microsoft Excel
 - Pivot Tables
